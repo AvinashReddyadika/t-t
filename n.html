@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avi Website</title>
+    <style>
+        .nav>h1{
+            display: inline-block;
+            position: relative;
+        }
+        .nav > h1:hover {
+            color: blue;
+        }
+        .courses,.tutorials,.practice,.jobs{
+            display: none;
+            position: absolute;
+        }
+        h1:hover+ .courses{
+            display: block;
+        }
+        h1:hover+ .tutorials{
+            display: block;
+        }
+        h1:hover+ .practice{
+            display: block;
+        }
+        h1:hover+ .jobs{
+            display: block;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <h1>Courses</h1>
+        <div class="courses">
+            <p>DSA/Placements</p>
+            <p>Banking</p>
+            <p>ML & Data Science</p>
+            <p>Development</p>
+            <p>Cloud/ DevOps</p>
+            <p>Programming languages</p>
+            <p>All courses</p>
+        </div>
+        <h1>Tutorials</h1>
+        <div class="tutorials">
+            <p>Python</p>
+            <p>Java</p>
+            <p>DevOps</p>
+            <p>DSA</p>
+            <p>ML & Data Science</p>
+            <p>React Js</p>
+            <p>Programming languages</p>
+            <p>Web Development</p>
+        </div>
+        <h1>Practice</h1>
+        <div class="practice">
+            <p>Practice Coding Problems</p>
+            <p>Nation Skillup- Ending Soon!</p>
+            <p>Problem of the Day</p>
+            <p>AL Agent Workshop (with Certification)</p>
+            <p>Study Abroad Championship</p>
+        </div>
+        <h1>Jobs</h1>
+        <div class="jobs">
+            <p>Apply Now!</p>
+            <p>Daily Job Notifications</p>
+            <p>Jobs Updates</p>
+            <p>Easy to handle</p>
+        </div>
+    </div>
+</body>
+</html>
